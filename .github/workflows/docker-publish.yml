@@ -7,7 +7,7 @@ name: Docker
 
 on:
   push:
-    branches: ["main", "pg19"]
+    branches: ["main"]
   pull_request:
     branches: ["main", "pg19"]
 
@@ -24,7 +24,7 @@ jobs:
       platforms: linux/amd64,linux/arm64
       output: image
       # A rerun keeps the run number and must never republish that tag.
-      push: ${{ github.event_name == 'push' && github.run_attempt == '1' }}
+      push: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && github.run_attempt == '1' }}
       cache: true
       cache-mode: max
       sign: 'false'

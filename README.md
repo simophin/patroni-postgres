@@ -7,14 +7,13 @@ The VectorChord version matches the database image shipped with Immich 4.0.
 [Immich 4.0 release notes](https://github.com/immich-app/immich/releases/tag/v4.0.0)
 
 Pull requests build on native amd64 and arm64 runners for validation.
-A push to `pg19` publishes one multi-platform image tagged with the Actions
+Only pushes to `main` publish a multi-platform image tagged with the Actions
 run number, such as `ghcr.io/simophin/patroni-postgres:v13` for run 13.
-The same rule applies to `main` after the PostgreSQL 19 branch is merged
-there. Pin the desired numbered image and use a PostgreSQL 19 data directory.
+Pin the desired numbered image and use a PostgreSQL 19 data directory.
 
 Pull request runs can leave gaps in the published numbers. Rerunning a
 workflow keeps its original number and performs validation only. A new push
-starts a fresh publishing run.
+to `main` starts a fresh publishing run.
 
 For existing Immich databases managed by Patroni, include `vchord` in the
 cluster's `shared_preload_libraries`. Follow Immich's extension update and
