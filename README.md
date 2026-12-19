@@ -6,7 +6,7 @@ It includes VectorChord 1.5.0, pgvector 0.8.7, PostGIS, pg_cron, pg_repack, and 
 The VectorChord version matches the database image shipped with Immich 4.0.
 [Immich 4.0 release notes](https://github.com/immich-app/immich/releases/tag/v4.0.0)
 
-Pull requests build the image for amd64 and arm64. Builds on the `pg19` branch publish
+Pull requests build the image on native amd64 and arm64 runners. Builds on the `pg19` branch publish
 it under the `pg19` tag. Use this image with PostgreSQL 19 data directories.
 
 For existing Immich databases managed by Patroni, include `vchord` in the
