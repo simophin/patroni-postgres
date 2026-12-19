@@ -20,7 +20,7 @@ RUN set -eux; \
         etcd-client \
         pgbackrest \
         postgresql-19-cron \
-        postgresql-19-pgvector \
+        postgresql-19-pgvector=0.8.7-2.pgdg12+1 \
         postgresql-19-postgis-3 \
         postgresql-19-repack \
         python3-venv \

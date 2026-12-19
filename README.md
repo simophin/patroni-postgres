@@ -2,7 +2,7 @@
 
 The `ghcr.io/simophin/patroni-postgres:pg19` image uses PostgreSQL 19 on
 Debian Bookworm and Patroni 4.1.6 with the etcd v3 backend and `etcdctl`.
-It includes VectorChord 1.5.0, pgvector, PostGIS, pg_cron, pg_repack, and pgBackRest.
+It includes VectorChord 1.5.0, pgvector 0.8.7, PostGIS, pg_cron, pg_repack, and pgBackRest.
 The VectorChord version matches the database image shipped with Immich 4.0.
 [Immich 4.0 release notes](https://github.com/immich-app/immich/releases/tag/v4.0.0)
 
